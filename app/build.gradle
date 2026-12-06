@@ -1,0 +1,19 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'local.roblox.launcher'
+    compileSdk 33
+    defaultConfig {
+        applicationId "local.roblox.launcher"
+        minSdk 16
+        targetSdk 33
+        versionCode 3
+        versionName "0.3"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildTypes { release { minifyEnabled false } }
+    lint { abortOnError false }
+}
